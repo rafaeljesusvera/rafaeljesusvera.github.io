@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal · Privacidad / Privacy</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:680px;margin:0 auto;padding:32px 20px;line-height:1.6;color:#1d1d1f;background:#fff}
+h1{font-size:1.8em;margin-bottom:.2em}h2{font-size:1.2em;margin-top:1.6em}
+hr{border:0;border-top:1px solid #d2d2d7;margin:2.5em 0}
+a{color:#c40500}.pie{margin-top:3em;font-size:.85em;color:#6e6e73}
+@media (prefers-color-scheme:dark){body{background:#000;color:#f5f5f7}a{color:#ff6b63}.pie{color:#98989d}hr{border-top-color:#38383a}}
+</style>
+</head>
+<body>
+<p><a href="#es">Español</a> · <a href="#en">English</a></p>
+<section id="es" lang="es"><h1>Política de privacidad de Personal</h1>
+<p><strong>Personal es una herramienta de trabajo: solo habla con el servidor de gestión de personal de tu empresa (personal.prisnap.com) y solo envía lo necesario para fichar y consultar tus datos laborales.</strong></p>
+<ul>
+<li>Tu cuenta de trabajador la crea y la gestiona tu empresa. La app no permite crear cuentas.</li>
+<li>Lo que envías (tus fichajes, pausas, solicitudes de corrección y firmas de documentos) lo guarda el servidor de tu empresa, que es la responsable de esos datos según la normativa laboral y de protección de datos.</li>
+<li>La ubicación solo se usa si tu empresa la ha activado para fichar: se lee una vez en el momento de fichar la entrada o la salida, nunca en segundo plano ni durante la jornada.</li>
+<li>No hay publicidad, ni rastreo, ni analíticas, ni SDK de terceros. No se comparte nada con otras empresas.</li>
+<li>En el iPhone solo se guarda la llave de tu sesión (en el llavero del sistema) y, mientras los abres, una copia temporal de los documentos que consultas.</li>
+</ul>
+<h2>Detalle técnico</h2>
+<ul>
+<li><strong>Inicio de sesión:</strong> sí, con el correo y la contraseña de la cuenta de trabajador que crea tu empresa (la misma de la web). La app los envía por HTTPS a <code>POST https://personal.prisnap.com/api/admin/token</code>; el servidor devuelve un token, que se guarda en el llavero (Keychain) del iPhone y se manda en cada petición como <code>Authorization: Bearer</code>. La contraseña no se guarda en el dispositivo. «Cerrar sesión» avisa al servidor (<code>/api/admin/logout</code>) y borra el token.</li>
+<li><strong>Alta de cuentas:</strong> no. La app no tiene registro: la cuenta la da de alta la empresa.</li>
+<li><strong>Datos que salen del dispositivo</strong> (todos van a <code>personal.prisnap.com</code>, el servidor de la plataforma Prisnap donde tu empresa gestiona su personal; todos quedan vinculados a tu cuenta de trabajador y ninguno se usa para rastreo):
+<ul>
+<li>Credenciales (correo y contraseña), solo al entrar.</li>
+<li>Fichajes: entrada y salida de la jornada (con el método «app») e inicio y fin de las pausas. La hora la pone el servidor.</li>
+<li>Ubicación precisa (latitud, longitud y precisión), una vez al fichar entrada o salida, <strong>solo si tu empresa tiene activado el registro de ubicación</strong>. Si lo tiene como obligatorio y no das permiso, no se puede fichar desde la app.</li>
+<li>Solicitudes de corrección: el fichaje, la hora de entrada y salida propuestas y el motivo que escribas.</li>
+<li>Firma de documentos: se hace en la página de firma del mismo servidor, abierta dentro de la app (Safari integrado).</li>
+<li>Consultas (lecturas, no envían datos nuevos): tu perfil (nombre), tu estado de fichaje, tus fichajes del mes, tus turnos, tu calendario anual con saldos de vacaciones y tus documentos.</li>
+</ul></li>
+<li><strong>Permisos que pide:</strong> solo ubicación «mientras se usa la app», y solo la primera vez que fichas con el registro de ubicación activado. Texto: «Para fichar, tu empresa pide saber que estás en el centro de trabajo.» No pide cámara, fotos, contactos, micrófono, notificaciones ni rastreo (ATT).</li>
+<li><strong>Borrar la cuenta:</strong> la app no tiene opción de borrar la cuenta, porque no es una cuenta personal: la crea y la gestiona tu empresa, que además debe conservar el registro de jornada el tiempo que exige la ley. Para que la den de baja o borren tus datos, pídeselo a tu empresa (responsable de los datos). Si no obtienes respuesta, escríbenos a <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a> y lo trasladaremos. Borrar la app elimina del iPhone el token y los documentos temporales.</li>
+</ul>
+<h2>Contacto</h2><p>¿Dudas, fallos o sugerencias? Escríbenos a <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a>.</p></section><hr>
+<section id="en" lang="en"><h1>Personal privacy policy</h1>
+<p><strong>Personal is a work tool: it only talks to your company's staff management server (personal.prisnap.com) and only sends what is needed to clock in and check your work data.</strong></p>
+<ul>
+<li>Your employee account is created and managed by your company. The app cannot create accounts.</li>
+<li>What you send (your time records, breaks, correction requests and document signatures) is stored by your company's server; your company is the controller of that data under labour and data protection law.</li>
+<li>Location is only used if your company has enabled it for clocking in: it is read once at the moment you clock in or out, never in the background or during the shift.</li>
+<li>There are no ads, tracking, analytics or third-party SDKs. Nothing is shared with other companies.</li>
+<li>The iPhone only stores your session key (in the system Keychain) and, while you open them, a temporary copy of the documents you view.</li>
+</ul>
+<h2>Technical details</h2>
+<ul>
+<li><strong>Sign-in:</strong> yes, with the email and password of the employee account created by your company (the same one as on the web). The app sends them over HTTPS to <code>POST https://personal.prisnap.com/api/admin/token</code>; the server returns a token, which is stored in the iPhone Keychain and sent with every request as <code>Authorization: Bearer</code>. The password is not stored on the device. "Sign out" notifies the server (<code>/api/admin/logout</code>) and deletes the token.</li>
+<li><strong>Account creation:</strong> no. The app has no sign-up: accounts are created by the company.</li>
+<li><strong>Data that leaves the device</strong> (all of it goes to <code>personal.prisnap.com</code>, the Prisnap platform server where your company manages its staff; all of it is linked to your employee account and none of it is used for tracking):
+<ul>
+<li>Credentials (email and password), only when signing in.</li>
+<li>Time records: clock-in and clock-out (with method "app") and start and end of breaks. The time is set by the server.</li>
+<li>Precise location (latitude, longitude and accuracy), once when clocking in or out, <strong>only if your company has enabled location recording</strong>. If it is required and you do not grant permission, you cannot clock in from the app.</li>
+<li>Correction requests: the record, the proposed clock-in and clock-out times and the reason you write.</li>
+<li>Document signing: done on the signing page of the same server, opened inside the app (in-app Safari).</li>
+<li>Queries (reads, no new data sent): your profile (name), clock-in status, this month's records, your shifts, your yearly calendar with vacation balances and your documents.</li>
+</ul></li>
+<li><strong>Permissions requested:</strong> only location "while using the app", and only the first time you clock in with location recording enabled. Text (in Spanish): "Para fichar, tu empresa pide saber que estás en el centro de trabajo." ("To clock in, your company asks to know that you are at the workplace.") No camera, photos, contacts, microphone, notifications or tracking (ATT).</li>
+<li><strong>Deleting the account:</strong> the app has no option to delete the account, because it is not a personal account: it is created and managed by your company, which must also keep working-time records for as long as the law requires. To have it closed or your data deleted, ask your company (the data controller). If you get no answer, write to <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a> and we will pass it on. Deleting the app removes the token and the temporary documents from the iPhone.</li>
+</ul>
+<h2>Contact</h2><p>Questions, bugs or suggestions? Write to <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a>.</p></section>
+<p class="pie">Diciembre de 2026 · December 2026 · Veramente</p>
+</body>
+</html>

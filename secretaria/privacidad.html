@@ -6,40 +6,198 @@
 <title>Secretaria Personal · Privacidad / Privacy</title>
 <style>
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:680px;margin:0 auto;padding:32px 20px;line-height:1.6;color:#1d1d1f;background:#fff}
-h1{font-size:1.8em;margin-bottom:.2em}h2{font-size:1.2em;margin-top:1.6em}
+h1{font-size:1.8em;margin-bottom:.2em}h2{font-size:1.2em;margin-top:1.6em}h3{font-size:1em;margin-top:1.4em}
 hr{border:0;border-top:1px solid #d2d2d7;margin:2.5em 0}
 a{color:#0a7d3e}.pie{margin-top:3em;font-size:.85em;color:#6e6e73}
-@media (prefers-color-scheme:dark){body{background:#000;color:#f5f5f7}a{color:#4cd07d}.pie{color:#98989d}hr{border-top-color:#38383a}}
+table{border-collapse:collapse;width:100%;font-size:.9em;margin:.6em 0}th,td{border:1px solid #d2d2d7;padding:6px 8px;text-align:left;vertical-align:top}th{background:#f5f5f7}
+@media (prefers-color-scheme:dark){body{background:#000;color:#f5f5f7}a{color:#4cd07d}.pie{color:#98989d}hr{border-top-color:#38383a}th,td{border-color:#38383a}th{background:#1c1c1e}}
 </style>
 </head>
 <body>
-<p><a href="#es">Español</a> · <a href="#en">English</a></p>
+<p><a href="#es">Español</a> · <a href="#en">English</a> · <a href="#tecnico">Detalle técnico</a> · <a href="#technical">Technical details</a></p>
+
 <section id="es" lang="es"><h1>Política de privacidad de Secretaria Personal</h1>
-<p><strong>No vendemos tus datos, no los compartimos con terceros para publicidad y no hay rastreo ni analíticas.</strong> La app solo usa tu información para ayudarte a ti.</p>
+<p><strong>No vendemos tus datos, no hay publicidad, no hay rastreo y la app no lleva ningún SDK de analíticas ni de terceros.</strong> La app solo usa tu información para ayudarte a ti.</p>
+
+<h2>Cuenta</h2>
+<ul>
+<li>La app <strong>no te crea ninguna cuenta</strong> y no tiene registro. Para empezar basta tu nombre y, si quieres, conectar tu cuenta de Google. También puedes entrar con «Probar con datos de ejemplo» sin conectar nada.</li>
+<li>Google se conecta con el inicio de sesión oficial de Google (en una ventana de Safari). La app guarda el acceso en el llavero de tu iPhone (sincronizado por tu iCloud), no tu contraseña.</li>
+<li>Opcionalmente puedes conectar «la nube» (secretaria.prisnap.com) con un correo y contraseña o una llave que ya tengas; la app no da de alta cuentas ahí.</li>
+</ul>
+
 <h2>Qué usa, y solo si tú lo conectas o lo permites</h2>
-<ul><li>Tu cuenta de Google (correo, calendario y documentos), Slack y otras herramientas de trabajo que conectes, para resumirte lo importante.</li>
-<li>Contactos, para saber a quién escribir cuando se lo pides.</li>
-<li>Salud (pasos, entrenos, sueño, peso y pulso), para el coach. Los datos de Salud no se usan para publicidad ni se venden.</li>
-<li>Cámara y fotos, para la foto de lo que comes o escanear el código de barras de un producto (se consulta su número en Open Food Facts).</li>
-<li>Micrófono y voz, cuando hablas con ella.</li></ul>
+<ul>
+<li><strong>Google (Gmail, Calendar y, si llevas facturas, Drive y Hojas de cálculo)</strong>: la app habla directamente con Google desde tu iPhone para leer, ordenar, responder correos y ver o crear citas. Esos datos no pasan por nuestros servidores.</li>
+<li><strong>Slack, Mivida y servidores MCP</strong> que conectes tú (con tu propio token, enlace o inicio de sesión): la app habla directamente con cada servicio.</li>
+<li><strong>Contactos</strong>: se consultan en el propio iPhone para saber a quién escribir. No se envían a ningún sitio.</li>
+<li><strong>Salud</strong> (pasos, actividad, entrenos, sueño, pulso, peso y otros datos del reloj): para el coach y los widgets. En el Apple Watch la app guarda en Salud los entrenos que haces con ella. Los datos de Salud nunca se usan para publicidad ni se venden.</li>
+<li><strong>Cámara y fotos</strong>: la foto de lo que comes, la pantalla de la máquina al acabar de correr (se lee en el iPhone) o escanear un código de barras (solo el número se consulta en Open Food Facts).</li>
+<li><strong>Micrófono y reconocimiento de voz</strong>: para hablarle en vez de escribir. El dictado lo hace el sistema de Apple; la app no guarda ni envía el audio.</li>
+<li><strong>Ubicación</strong> (solo mientras usas la app): para medir distancia y ritmo al correr, y para el tiempo del lugar donde estás (aproximada, a un kilómetro).</li>
+<li><strong>Movimiento</strong>: para contar kilómetros con tus pasos en cinta.</li>
+</ul>
+
+<h2>Inteligencia artificial</h2>
+<p>El análisis se hace con la inteligencia artificial de Apple <strong>en el propio dispositivo</strong>. Si conectas la nube, el trabajo lo preparan agentes en ese espacio privado. Si pegas tu propia llave de ElevenLabs, el texto que la app te lee en voz alta se envía a ElevenLabs para generar el audio.</p>
+
 <h2>Dónde se guarda</h2>
-<p>En tu dispositivo y en tu espacio privado en la nube de la app, que solo se usa para darte el servicio. Parte del análisis se hace con inteligencia artificial, en el propio dispositivo o en ese espacio privado.</p>
+<p>En tu dispositivo y en tu iCloud (tus preferencias, tareas y marcas se sincronizan entre tu iPhone y tu Mac). Si conectas la nube (secretaria.prisnap.com), además se guarda allí lo que decides en la app, tus mensajes y fotos al asistente, tus comidas, tus datos de Salud, tus meditaciones y el registro de errores de la app, para darte el servicio.</p>
+
 <h2>Borrar tus datos</h2>
-<p>Puedes desconectar cualquier servicio cuando quieras y pedirnos que borremos todo lo tuyo.</p>
+<ul>
+<li>En <strong>Ajustes</strong> puedes desconectar cualquier servicio (Google, otras cuentas de Gmail, Slack, Mivida, Drive, servidores MCP, ElevenLabs y la nube). Desconectar borra el acceso guardado en tu llavero.</li>
+<li>Al no haber cuenta en la app, <strong>no hay un botón de «borrar cuenta»</strong>: lo que vive en tu iPhone se borra al borrar la app. Lo que se guardó en la nube, pídenos que lo borremos escribiendo a <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a> y lo eliminamos.</li>
+<li>Puedes retirar los permisos (Salud, Contactos, Cámara, Fotos, Micrófono, Ubicación…) cuando quieras en los Ajustes del iPhone.</li>
+</ul>
+
 <h2>Contacto</h2><p>¿Dudas, fallos o sugerencias? Escríbenos a <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a>.</p></section><hr>
+
 <section id="en" lang="en"><h1>Secretaria Personal privacy policy</h1>
-<p><strong>We do not sell your data, we do not share it with third parties for advertising, and there is no tracking or analytics.</strong> The app only uses your information to help you.</p>
+<p><strong>We do not sell your data, there are no ads, there is no tracking, and the app contains no analytics or third-party SDKs.</strong> The app only uses your information to help you.</p>
+
+<h2>Account</h2>
+<ul>
+<li>The app <strong>does not create an account</strong> and has no sign-up. To start you only enter your name and, if you want, connect your Google account. You can also tap “Probar con datos de ejemplo” (try with sample data) without connecting anything.</li>
+<li>Google is connected through Google's official sign-in (in a Safari window). The app keeps the access grant in your iPhone's keychain (synced through your iCloud), never your password.</li>
+<li>Optionally you can connect “the cloud” (secretaria.prisnap.com) with an email and password or a key you already have; the app does not create accounts there.</li>
+</ul>
+
 <h2>What it uses, only if you connect or allow it</h2>
-<ul><li>Your Google account (email, calendar and documents), Slack and other work tools you connect, to summarize what matters.</li>
-<li>Contacts, to know who to write to when you ask.</li>
-<li>Health (steps, workouts, sleep, weight and heart rate), for the coach. Health data is never used for advertising or sold.</li>
-<li>Camera and photos, to photograph your meals or scan a product barcode (its number is looked up in Open Food Facts).</li>
-<li>Microphone and speech, when you talk to it.</li></ul>
+<ul>
+<li><strong>Google (Gmail, Calendar and, if you manage invoices, Drive and Sheets)</strong>: the app talks directly to Google from your iPhone to read, sort and reply to email and to see or create events. This data does not go through our servers.</li>
+<li><strong>Slack, Mivida and MCP servers</strong> you connect (with your own token, link or sign-in): the app talks directly to each service.</li>
+<li><strong>Contacts</strong>: looked up on the iPhone itself to know who to write to. They are not sent anywhere.</li>
+<li><strong>Health</strong> (steps, activity, workouts, sleep, heart rate, weight and other watch data): for the coach and the widgets. On Apple Watch the app saves to Health the workouts you do with it. Health data is never used for advertising or sold.</li>
+<li><strong>Camera and photos</strong>: photographing your meals, the treadmill screen after a run (read on the iPhone), or scanning a barcode (only the number is looked up in Open Food Facts).</li>
+<li><strong>Microphone and speech recognition</strong>: to talk instead of type. Dictation is done by Apple's system; the app does not store or send the audio.</li>
+<li><strong>Location</strong> (only while using the app): to measure distance and pace when running, and for the weather where you are (approximate, about one kilometre).</li>
+<li><strong>Motion</strong>: to count kilometres from your steps on a treadmill.</li>
+</ul>
+
+<h2>Artificial intelligence</h2>
+<p>Analysis is done with Apple's artificial intelligence <strong>on the device</strong>. If you connect the cloud, the work is prepared by agents in that private space. If you paste your own ElevenLabs key, the text the app reads aloud is sent to ElevenLabs to generate the audio.</p>
+
 <h2>Where it is stored</h2>
-<p>On your device and in your private space in the app's cloud, used only to provide the service. Part of the analysis is done with artificial intelligence, on the device or in that private space.</p>
+<p>On your device and in your iCloud (your preferences, tasks and marks sync between your iPhone and your Mac). If you connect the cloud (secretaria.prisnap.com), it also stores what you decide in the app, your messages and photos to the assistant, your meals, your Health data, your meditations and the app's error log, in order to provide the service.</p>
+
 <h2>Deleting your data</h2>
-<p>You can disconnect any service at any time and ask us to delete all your data.</p>
-<h2>Contact</h2><p>Questions, bugs or suggestions? Write to <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a>.</p></section>
+<ul>
+<li>In <strong>Settings</strong> you can disconnect any service (Google, other Gmail accounts, Slack, Mivida, Drive, MCP servers, ElevenLabs and the cloud). Disconnecting deletes the stored access from your keychain.</li>
+<li>Since the app has no account, <strong>there is no “delete account” button</strong>: what lives on your iPhone is deleted when you delete the app. For anything stored in the cloud, ask us at <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a> and we will delete it.</li>
+<li>You can revoke permissions (Health, Contacts, Camera, Photos, Microphone, Location…) at any time in the iPhone Settings.</li>
+</ul>
+
+<h2>Contact</h2><p>Questions, bugs or suggestions? Write to <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a>.</p></section><hr>
+
+<section id="tecnico" lang="es"><h1>Detalle técnico</h1>
+
+<h3>1. Inicio de sesión</h3>
+<ul>
+<li>Sin cuenta propia ni alta dentro de la app. Primera pantalla: nombre + «Conectar» Google (opcional) o «Probar con datos de ejemplo».</li>
+<li>Google: OAuth 2.0 con PKCE mediante <code>ASWebAuthenticationSession</code> (accounts.google.com / oauth2.googleapis.com). Permisos: <code>gmail.modify</code>, <code>calendar.events</code> y, solo si se activan las facturas, <code>drive</code>. El token de refresco se guarda en el Llavero (sincronizable por iCloud).</li>
+<li>Nube (opcional): correo y contraseña de una cuenta ya existente en secretaria.prisnap.com, o una llave pegada; se canjea por una llave que va al Llavero y se envía como <code>Bearer</code>.</li>
+<li>Servidores MCP (opcional): OAuth estándar de MCP (registro dinámico + PKCE, vuelta por 127.0.0.1) o enlace con clave. Slack: token de usuario pegado. Mivida: enlace de IA y, para el estado «Meditando», correo y contraseña de Mivida en el Llavero (sesión por cookie).</li>
+</ul>
+
+<h3>2. Datos que salen del dispositivo</h3>
+<table>
+<tr><th>Dato</th><th>Destino</th><th>Cuándo</th><th>Vinculado a ti</th><th>Rastreo</th></tr>
+<tr><td>Correos, citas, archivos de Drive y Hojas</td><td>Google (googleapis.com)</td><td>Si conectas Google</td><td>Sí (tu cuenta de Google)</td><td>No</td></tr>
+<tr><td>Mensajes y búsquedas de Slack</td><td>slack.com</td><td>Si pegas tu token</td><td>Sí</td><td>No</td></tr>
+<tr><td>Consultas a herramientas</td><td>Servidores MCP que conectes</td><td>Si los conectas</td><td>Sí (tu sesión en ese servicio)</td><td>No</td></tr>
+<tr><td>Estado «Meditando · N min»</td><td>mivida.prisnap.com</td><td>Si lo conectas</td><td>Sí</td><td>No</td></tr>
+<tr><td>Decisiones y comentarios sobre asuntos, mensajes al asistente (texto, transcripción de voz, imágenes), comidas (texto y foto), datos de Salud diarios, meditaciones, uso de informes, datos y clasificación de gastos, registro de errores (texto, nombre del aparato, versión), token de avisos push + nombre del dispositivo, ubicación aproximada (3 decimales) y nombre de la ciudad para el tiempo</td><td>secretaria.prisnap.com</td><td>Solo con la nube conectada</td><td>Sí (tu cuenta de la nube)</td><td>No</td></tr>
+<tr><td>Texto a leer en voz alta</td><td>api.elevenlabs.io</td><td>Solo si pegas tu llave de ElevenLabs</td><td>Sí (tu llave)</td><td>No</td></tr>
+<tr><td>Número del código de barras</td><td>world.openfoodfacts.org</td><td>Al escanear un producto</td><td>No</td><td>No</td></tr>
+<tr><td>Símbolo bursátil</td><td>query1.finance.yahoo.com</td><td>Al ver la gráfica de un valor</td><td>No</td><td>No</td></tr>
+<tr><td>Preferencias, tareas y marcas; accesos guardados</td><td>Tu iCloud (almacén clave-valor y Llavero de iCloud, de Apple)</td><td>Siempre que uses iCloud</td><td>Sí (tu Apple ID)</td><td>No</td></tr>
+<tr><td>Audio para el dictado</td><td>Reconocimiento de voz de Apple</td><td>Al hablarle</td><td>Según Apple</td><td>No</td></tr>
+<tr><td>Llave de la nube (al reloj)</td><td>Tu Apple Watch (WatchConnectivity)</td><td>Con la nube conectada</td><td>—</td><td>No</td></tr>
+</table>
+<p>Se quedan en el dispositivo: contactos, recorrido GPS y pasos del entreno, lectura de la pantalla de la máquina (Vision), análisis con la IA de Apple. Sin identificador de publicidad, sin SDK de analíticas, sin dominios de rastreo.</p>
+
+<h3>3. Permisos que pide</h3>
+<table>
+<tr><th>Permiso</th><th>Texto que ves</th></tr>
+<tr><td>Contactos</td><td>Para saber a dónde mandar un correo o un WhatsApp cuando se lo pides a la secretaria.</td></tr>
+<tr><td>Salud (leer, iPhone)</td><td>Para que el coach vea tus pasos, entrenos, sueño, peso y pulso del reloj y te diga cómo vas.</td></tr>
+<tr><td>Salud (escribir, iPhone)</td><td>Para que el reloj guarde en Salud los entrenos que haces con la Secretaria.</td></tr>
+<tr><td>Salud (leer, Apple Watch)</td><td>Para medir el pulso, el ritmo y cómo corres mientras entrenas.</td></tr>
+<tr><td>Salud (escribir, Apple Watch)</td><td>Para guardar en Salud el entreno que haces con la Secretaria.</td></tr>
+<tr><td>Cámara</td><td>Para hacer la foto de lo que comes, o de la pantalla de la máquina al acabar de correr.</td></tr>
+<tr><td>Fotos</td><td>Para elegir del carrete la foto de lo que has comido.</td></tr>
+<tr><td>Micrófono</td><td>Para que puedas hablarle al jefe en vez de escribir.</td></tr>
+<tr><td>Reconocimiento de voz</td><td>Para pasar a texto lo que le dices al jefe.</td></tr>
+<tr><td>Ubicación (mientras se usa)</td><td>Para medir la distancia y el ritmo mientras corres, y para darte el tiempo de donde estés.</td></tr>
+<tr><td>Movimiento</td><td>Para contar los kilómetros con tus pasos cuando corres en cinta y el GPS no se mueve.</td></tr>
+<tr><td>Notificaciones</td><td>Avisos (incluidos urgentes) de lo que llega a tu mesa.</td></tr>
+</table>
+<p>Modos en segundo plano: audio (leer en voz alta y meditación), actualización y procesado en segundo plano, ubicación (solo durante un entreno), y en el reloj entreno y mindfulness.</p>
+
+<h3>4. Borrar la cuenta y los datos</h3>
+<ul>
+<li>No existe opción de «borrar cuenta» en la app, porque la app no crea cuentas.</li>
+<li>Ajustes → cada conexión tiene «Quitar» / «Desconectar» (Google, Gmail, MCP, Slack, Mivida, Drive, Facturación, voz de IA) y «Desconectar la nube»: borran el acceso del Llavero. No borran datos en los servicios de terceros ni en la nube.</li>
+<li>Ajustes → «Salir de los datos de ejemplo» vuelve a la bienvenida.</li>
+<li>Borrado de lo guardado en la nube: a petición en <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a>.</li>
+</ul>
+</section><hr>
+
+<section id="technical" lang="en"><h1>Technical details</h1>
+
+<h3>1. Sign-in</h3>
+<ul>
+<li>No account of its own and no sign-up inside the app. First screen: name + “Connect” Google (optional) or “Try with sample data”.</li>
+<li>Google: OAuth 2.0 with PKCE via <code>ASWebAuthenticationSession</code> (accounts.google.com / oauth2.googleapis.com). Scopes: <code>gmail.modify</code>, <code>calendar.events</code> and, only if invoices are enabled, <code>drive</code>. The refresh token is stored in the Keychain (iCloud-syncable).</li>
+<li>Cloud (optional): email and password of an existing secretaria.prisnap.com account, or a pasted key; exchanged for a key kept in the Keychain and sent as <code>Bearer</code>.</li>
+<li>MCP servers (optional): standard MCP OAuth (dynamic registration + PKCE, loopback redirect on 127.0.0.1) or a link with an embedded key. Slack: pasted user token. Mivida: AI link and, for the “Meditating” status, Mivida email and password in the Keychain (cookie session).</li>
+</ul>
+
+<h3>2. Data that leaves the device</h3>
+<table>
+<tr><th>Data</th><th>Destination</th><th>When</th><th>Linked to you</th><th>Tracking</th></tr>
+<tr><td>Email, events, Drive files and Sheets</td><td>Google (googleapis.com)</td><td>If you connect Google</td><td>Yes (your Google account)</td><td>No</td></tr>
+<tr><td>Slack messages and searches</td><td>slack.com</td><td>If you paste your token</td><td>Yes</td><td>No</td></tr>
+<tr><td>Tool queries</td><td>MCP servers you connect</td><td>If you connect them</td><td>Yes (your session there)</td><td>No</td></tr>
+<tr><td>“Meditating · N min” status</td><td>mivida.prisnap.com</td><td>If you connect it</td><td>Yes</td><td>No</td></tr>
+<tr><td>Decisions and feedback on items, messages to the assistant (text, voice transcript, images), meals (text and photo), daily Health data, meditations, report usage, expense data and classification, error log (text, device name, version), push token + device name, approximate location (3 decimals) and city name for the weather</td><td>secretaria.prisnap.com</td><td>Only with the cloud connected</td><td>Yes (your cloud account)</td><td>No</td></tr>
+<tr><td>Text to be read aloud</td><td>api.elevenlabs.io</td><td>Only if you paste your ElevenLabs key</td><td>Yes (your key)</td><td>No</td></tr>
+<tr><td>Barcode number</td><td>world.openfoodfacts.org</td><td>When scanning a product</td><td>No</td><td>No</td></tr>
+<tr><td>Stock ticker symbol</td><td>query1.finance.yahoo.com</td><td>When viewing a stock chart</td><td>No</td><td>No</td></tr>
+<tr><td>Preferences, tasks and marks; stored access grants</td><td>Your iCloud (Apple key-value store and iCloud Keychain)</td><td>Whenever you use iCloud</td><td>Yes (your Apple ID)</td><td>No</td></tr>
+<tr><td>Dictation audio</td><td>Apple speech recognition</td><td>When you speak to it</td><td>Per Apple</td><td>No</td></tr>
+<tr><td>Cloud key (to the watch)</td><td>Your Apple Watch (WatchConnectivity)</td><td>With the cloud connected</td><td>—</td><td>No</td></tr>
+</table>
+<p>Stays on the device: contacts, workout GPS route and steps, treadmill screen reading (Vision), analysis with Apple's AI. No advertising identifier, no analytics SDK, no tracking domains.</p>
+
+<h3>3. Permissions requested</h3>
+<table>
+<tr><th>Permission</th><th>Prompt text (Spanish, as shown)</th></tr>
+<tr><td>Contacts</td><td>Para saber a dónde mandar un correo o un WhatsApp cuando se lo pides a la secretaria. <em>(To know where to send an email or WhatsApp when you ask.)</em></td></tr>
+<tr><td>Health read (iPhone)</td><td>Para que el coach vea tus pasos, entrenos, sueño, peso y pulso del reloj y te diga cómo vas. <em>(So the coach can see your steps, workouts, sleep, weight and heart rate.)</em></td></tr>
+<tr><td>Health write (iPhone)</td><td>Para que el reloj guarde en Salud los entrenos que haces con la Secretaria. <em>(So the watch saves your workouts to Health.)</em></td></tr>
+<tr><td>Health read (Apple Watch)</td><td>Para medir el pulso, el ritmo y cómo corres mientras entrenas. <em>(To measure heart rate and pace while training.)</em></td></tr>
+<tr><td>Health write (Apple Watch)</td><td>Para guardar en Salud el entreno que haces con la Secretaria. <em>(To save your workout to Health.)</em></td></tr>
+<tr><td>Camera</td><td>Para hacer la foto de lo que comes, o de la pantalla de la máquina al acabar de correr. <em>(To photograph your meal or the treadmill screen.)</em></td></tr>
+<tr><td>Photos</td><td>Para elegir del carrete la foto de lo que has comido. <em>(To pick a meal photo from your library.)</em></td></tr>
+<tr><td>Microphone</td><td>Para que puedas hablarle al jefe en vez de escribir. <em>(So you can talk instead of type.)</em></td></tr>
+<tr><td>Speech recognition</td><td>Para pasar a texto lo que le dices al jefe. <em>(To transcribe what you say.)</em></td></tr>
+<tr><td>Location (when in use)</td><td>Para medir la distancia y el ritmo mientras corres, y para darte el tiempo de donde estés. <em>(For running distance/pace and local weather.)</em></td></tr>
+<tr><td>Motion</td><td>Para contar los kilómetros con tus pasos cuando corres en cinta y el GPS no se mueve. <em>(To count treadmill kilometres from steps.)</em></td></tr>
+<tr><td>Notifications</td><td>Alerts (including time-sensitive) about what reaches your desk.</td></tr>
+</table>
+<p>Background modes: audio (reading aloud and meditation), background fetch and processing, location (only during a workout), and on the watch workout and mindfulness.</p>
+
+<h3>4. Deleting the account and data</h3>
+<ul>
+<li>There is no “delete account” option in the app, because the app does not create accounts.</li>
+<li>Settings → every connection has “Quitar” / “Desconectar” (Google, Gmail, MCP, Slack, Mivida, Drive, Invoicing, AI voice) and “Desconectar la nube”: they delete the access from the Keychain. They do not delete data held by third-party services or in the cloud.</li>
+<li>Settings → “Salir de los datos de ejemplo” returns to the welcome screen.</li>
+<li>Deletion of data stored in the cloud: on request at <a href="mailto:holaveramente@gmail.com">holaveramente@gmail.com</a>.</li>
+</ul>
+</section>
+
 <p class="pie">Diciembre de 2026 · December 2026 · Veramente</p>
 </body>
 </html>
